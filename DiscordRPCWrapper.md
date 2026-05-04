@@ -178,7 +178,7 @@ Removes Rich Presence from the user's profile entirely (`ClearRichPresence`).
 
 ## Notes
 
-- All methods check `IsReady` before executing — calls made before initialization are silently ignored.
+- All methods check `IsReady` before executing - calls made before initialization are silently ignored.
 - The wrapper maintains two internal `Activity` objects: `currentActivity` (may have buttons) and `noButtons` (a copy without buttons). This is required because the Discord SDK does not allow removing buttons from an existing activity.
 - Timestamps are stored and returned in **UTC**.
 
