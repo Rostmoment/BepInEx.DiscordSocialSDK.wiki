@@ -4,7 +4,7 @@
 
 `IDiscordMetaDataSerializable` is an interface for objects that can be serialized into Discord message metadata and restored from it.
 
-Discord message metadata is a simple `Dictionary<string, string>` — key/value string pairs that are transmitted alongside a message through the Discord Social SDK.
+Discord message metadata is a simple `Dictionary<string, string>` - key/value string pairs that are transmitted alongside a message through the Discord Social SDK.
 
 ---
 
@@ -16,7 +16,7 @@ public Dictionary<string, string> Serialize();
 ```
 Serializes the object into a string dictionary that will be attached to the message as metadata.
 
-**Returns:** `Dictionary<string, string>` — a set of key/value pairs representing the object's state.
+**Returns:** `Dictionary<string, string>` - a set of key/value pairs representing the object's state.
 
 ---
 
