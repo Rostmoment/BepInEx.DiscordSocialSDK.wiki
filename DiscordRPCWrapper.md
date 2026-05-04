@@ -89,10 +89,10 @@ Sets the main text fields of the Rich Presence.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `name` | `string` | Activity name |
-| `details` | `string` | Details line |
-| `detailsURL` | `string?` | URL for the details line |
-| `state` | `string?` | State line |
-| `stateURL` | `string?` | URL for the state line |
+| `details` | `string` | Details line. If `null`, the current value is preserved |
+| `detailsURL` | `string` | URL for the details line. If `null`, the current value is preserved |
+| `state` | `string` | State line. If `null`, the current value is preserved |
+| `stateURL` | `string` | URL for the state line. If `null`, the current value is preserved |
 
 ---
 
