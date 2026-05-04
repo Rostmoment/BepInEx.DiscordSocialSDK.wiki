@@ -2,7 +2,7 @@
 
 **Namespace:** `BepInEx.DiscordSocialSDK.Client`
 
-`ClientWrapper` is a high-level wrapper around the Discord Social SDK `Client`. It encapsulates OAuth authorization, token management, message sending, and online status management.
+`ClientWrapper` is a high-level wrapper around the Discord Social SDK `Client`. It encapsulates OAuth authorization, token management, message sending, and online status management. Authorization is triggered automatically when the object is constructed
 
 ---
 
@@ -150,23 +150,6 @@ public bool OpenMessageInDiscordIfCan(ulong messageId, Client.ProvisionalUserMer
 ```
 
 Opens a message in Discord if possible (`Client.CanOpenMessageInDiscord`). Returns `true` on success.
-
----
-
-## Authorization Flow
-
-Authorization is triggered automatically when the object is constructed:
-
-```
-ClientWrapper(appId)
-  └── Initialize()
-        ├── [RefreshToken exists] → Client.RefreshToken() → OnRefreshTokenReceived()
-        └── [no token]           → StartOAuthFlow() → AuthCallback() → GetToken()
-              └── OnTokenReceived() → Client.UpdateToken() → OnTokenUpdated()
-                    └── Client.Connect() + subscribe to message events
-```
-
-The refresh token is persisted via `PlayerPrefs` under the key `RefreshToken{ApplicationID}`.
 
 ---
 
