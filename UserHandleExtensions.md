@@ -57,6 +57,8 @@ The size is passed directly as a numeric value in the `?size=` URL query paramet
 | 256 | 256×256 |
 | 512 | 512×512 |
 | 1024 | 1024×1024 |
+| 2048 | 2048×2048 |
+| 4096 | 4096×4096 |
 
 > Specific enum members are defined in `BepInEx.DiscordSocialSDK.Enums.AvatarSize`.
 
