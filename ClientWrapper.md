@@ -158,7 +158,6 @@ Opens a message in Discord if possible (`Client.CanOpenMessageInDiscord`). Retur
 ```csharp
 ClientWrapper client = new ClientWrapper(123456789012345678UL);
 
-// Once IsReady == true:
 client.SetOnlineStatus(StatusType.Idle);
 
 client.SendMessageToUser(
@@ -167,3 +166,7 @@ client.SendMessageToUser(
     new Dictionary<string, string> { { "source", "game" } }
 );
 ```
+
+## Notes
+
+- Sometimes methods and properties may throw `NullReferenceException` due to bad internet connection, check `IsReady` before using them
