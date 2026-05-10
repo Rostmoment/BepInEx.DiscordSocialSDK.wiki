@@ -21,7 +21,7 @@ Uses `UnityWebRequest` to perform a synchronous download.
 | `userHandle` | `UserHandle` | The Discord user |
 | `size` | `AvatarSize` | Desired avatar size |
 
-**Returns:** `byte[]` — raw bytes of the PNG avatar image.
+**Returns:** `byte[]` - raw bytes of the PNG avatar image.
 
 ---
 
@@ -40,7 +40,7 @@ Uses the legacy `WWW` class for synchronous download. The returned texture has t
 | `userHandle` | `UserHandle` | The Discord user |
 | `size` | `AvatarSize` | Desired avatar size |
 
-**Returns:** `Texture2D` — a Unity texture containing the user's avatar.
+**Returns:** `Texture2D` - a Unity texture containing the user's avatar.
 
 ---
 
@@ -66,7 +66,7 @@ The size is passed directly as a numeric value in the `?size=` URL query paramet
 
 ## Notes
 
-> ⚠️ **Synchronous download.** Both methods block the calling thread until the download completes (`while (!operation.isDone) {}`). Calling from the Unity main thread will cause a freeze
+- **Synchronous download.** Both methods block the calling thread until the download completes (`while (!operation.isDone) {}`). Calling from the Unity main thread will cause a freeze
 
 ---
 
@@ -76,9 +76,9 @@ The size is passed directly as a numeric value in the `?size=` URL query paramet
 UserHandle user = client.GetSelfUser();
 
 // Get avatar as raw bytes
-byte[] pngBytes = user.GetAvatarAsBytes(AvatarSize.Size128);
+byte[] pngBytes = user.GetAvatarAsBytes(AvatarSize._128x128);
 
 // Get avatar as a Unity texture
-Texture2D avatarTexture = user.GetAvatarAsTexture(AvatarSize.Size64);
+Texture2D avatarTexture = user.GetAvatarAsTexture(AvatarSize._1024x1024);
 rawImage.texture = avatarTexture;
 ```
