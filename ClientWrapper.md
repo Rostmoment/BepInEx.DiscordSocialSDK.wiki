@@ -136,7 +136,7 @@ When passing an `IDiscordMetaDataSerializable[]` array, all objects are serializ
 |-----------|-----------|
 | `CannotSendMessageToThisUserException` | The target user cannot receive messages |
 | `CannotSendEmptyMessageException` | The message text is empty |
-| `UknownDiscordException` | An unknown Discord SDK error occurred |
+| `UnknownDiscordException` | An unknown Discord SDK error occurred |
 | `ArgumentException` | Duplicate metadata keys across serializable objects |
 
 ---
